@@ -1,0 +1,65 @@
+    1  ls -l
+    2  clean
+    3  clear
+    4  echo $HOME
+    5  man
+    6  man man
+    7  man pwd
+    8  pwd
+    9  whoami
+   10  ls -la
+   11  mKdir clase4
+   12  mkdir clase4
+   13  cd clase4
+   14  cat > archivo1.txt
+   15  ls -l
+   16  cat archivo1.txt 
+   17  cat > archivo2.txt
+   18  ls -l
+   19  cat archivo2.txt
+   20  cat *.txt
+   21  cat archivo1.txt archivo2.txt > archivo3.txt
+   22  ls -l
+   23  cat archivo3.txt
+   24  grep Linea2 archivo3.txt
+   25  grep -c Linea2 archivo3.txt
+   26  grep -n Linea2 archivo3.txt
+   27  grep -v Linea2 archivo3.txt
+   28  grep -i linea2 archivo3.txt
+   29  pwd
+   30  cd ..
+   31  ssh-keygen -t ed25519
+   32  cd .ssh
+   33  pwd
+   34  ls -l
+   35  cat id_ed25519,pub
+   36  ssh-keygen -t ed25519
+   37  cat id_ed25519.pub
+   38  cat id-id25519.pub
+   39  cat id_ed25519.pub
+   40  cat id-ed25519.pub
+   41  cat id-ED25519.pub
+   42  cat id_ED25519.pub
+   43  pwd
+   44  ls -la
+   45  cd .ssh
+   46  cat id-ed25519.pu
+   47  shh-keygen -t ed25519
+   48  ssh-keygen -t ed25519
+   49  cat .ssh/id_ed25519.pub
+   50  cat .ssh id_ed25519.pub
+   51  pwd
+   52  pwd
+   53  psdadaasd9.pub
+   54  dasd
+   55  dsa
+   56  w
+   57  cat .ssh id_ed2551pdpwd
+   58  ls .la
+   59  wxit
+   60  git clone https://github.com/em1gal/vmvagrant_repo.git
+   61  ls
+   62  git status
+   63  cd vmvagrant_repo
+   64  ls
+   65  history > historial.txs
